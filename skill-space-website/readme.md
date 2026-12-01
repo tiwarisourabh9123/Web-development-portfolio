@@ -1,6 +1,7 @@
 # Skill Space – E-Learning Website using HTML5, CSS3, Bootstrap5 and JavaScript 
 
-![E-Learning Website](preview.jpg)
+<img width="1340" height="615" alt="Skill Space preview" src="https://github.com/user-attachments/assets/ec7484a7-a20b-465f-a98e-4a51a68ed25d" />
+
 
 The project involves the creation of an e-learning website using HTML, CSS, Bootstrap 5, and JavaScript. The website aims to provide a user-friendly and responsive platform for learners to access educational content. 
 
